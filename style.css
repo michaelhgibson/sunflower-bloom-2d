@@ -1,0 +1,94 @@
+
+html,body{
+  margin:0;
+  height:100%;
+  overflow:hidden;
+  background:#000;
+  font-family: system-ui, sans-serif;
+}
+
+canvas{
+  width:100vw;
+  height:100vh;
+  display:block;
+}
+
+.screen{
+  position:absolute;
+  inset:0;
+  background:linear-gradient(#ffd1dc,#fff);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+
+.titleWrap{
+  text-align:center;
+}
+
+.title{
+  color:#ffd45c;
+  font-weight:900;
+  font-size:64px;
+  text-transform:lowercase;
+}
+
+.bloom{
+  display:block;
+  font-size:84px;
+}
+
+.sunO{
+  display:inline-block;
+  width:50px;
+  height:50px;
+  border-radius:50%;
+  background:radial-gradient(circle,#5a3218 30%,#ffcc4d 31%);
+  margin:0 4px;
+}
+
+button{
+  margin-top:20px;
+  padding:12px 20px;
+  font-size:20px;
+  font-weight:bold;
+  cursor:pointer;
+}
+
+#noteModal{
+  position:absolute;
+  inset:0;
+  background:rgba(0,0,0,.5);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+
+.paper{
+  background:#fff3da;
+  padding:20px;
+  border-radius:12px;
+  width:400px;
+  position:relative;
+}
+
+#closeNote{
+  position:absolute;
+  right:10px;
+  top:5px;
+  font-size:20px;
+  border:none;
+  background:none;
+  cursor:pointer;
+}
+
+.bubble{
+  position:absolute;
+  background:white;
+  padding:8px 12px;
+  border-radius:12px;
+  font-size:14px;
+  text-transform:lowercase;
+}
+
+.hidden{display:none;}
